@@ -1,0 +1,46 @@
+﻿name: Publish Search Roleplay Release Assets
+
+on:
+  push:
+    tags:
+      - 'cache-v*'
+      - 'v*'
+
+jobs:
+  publish:
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout tag
+        uses: actions/checkout@v4
+
+      - name: Publish Model Cache Release (cache-v*)
+        if: startsWith(github.ref, 'refs/tags/cache-v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "SearchRP 0.3.DL Model Cache (${{ github.ref_name }})"
+          make_latest: "false"
+          overwrite_files: true
+          files: |
+            staging/SearchRP_ModelCache.zip
+            cache_manifest.json
+          body: |
+            ### SearchRP 0.3.DL Model Cache (`${{ github.ref_name }}`)
+            - Unified 0.3.DL custom models cache for **SearchRP Client (Android)** and **Search Roleplay Launcher (PC)**
+            - Automatically validated and synced before entering the game so no in-game model download is required.
+
+      - name: Publish PC Launcher Release (v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "Search Roleplay Launcher ${{ github.ref_name }}"
+          make_latest: "true"
+          overwrite_files: true
+          files: |
+            staging/SearchRoleplayLauncher.exe
+            manifest.json
+          body: |
+            ### Search Roleplay Launcher `${{ github.ref_name }}`
+            - Official All-in-One Windows PC Launcher for Search Roleplay (`104.234.180.159:7777`)
+            - Automatic 0.3.DL Model Cache validation & pre-download before launching the game.
