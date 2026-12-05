@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "launcher": {
-    "version": "3.6.0",
+    "version": "3.7.0",
     "mandatory": true,
     "download_url": "https://github.com/Reyhanzz/search-roleplay-launcher/releases/latest/download/SearchRoleplayLauncher.exe",
-    "sha256": "fc08d38476206d06a9d073f8cc5e78d7878c9266fc0eecf58e6c75be86fa8166",
+    "sha256": "00e0b9006ef91cbe118379ec7fd9cd7d79ebe22b51e606d312d47f84d7b2b68c",
     "changelog": [
-      "Added automatic Server Password detection (Hero Banner LOCKED badge, Home indicator, and real-time pre-launch probe)",
-      "Added GTA Noir Server Password modal with Show/Hide eye toggle, Remember Password option, inline validation shake, and EN/ID support",
-      "Passed server password (-z) seamlessly to OpenMP built-in client, Auto-Relog, and added Wrong Password detection from chatlog"
+      "Added mandatory 0.3.DL Model Cache validation on PLAY NOW (auto-sync & verify all 335 custom models before entering game so zero in-game downloads are needed)",
+      "Added automatic SHA-256 archive verification, incremental model extraction, and dual 0x%08X + 0x%X NTFS hardlink pairing for both OpenMP and SA-MP 0.3.DL",
+      "Added automatic remote cache update detection via cache_manifest.json and Relay/SOCKS5 cache mirroring"
     ]
   },
   "remote_config": {
@@ -32,7 +32,17 @@
       "enabled": true,
       "client_id": "1574666414546100324",
       "large_image": "logo",
-      "large_text": "SEARCH ROLEPLAY"
+      "large_text": "Search Roleplay"
+    },
+    "model_cache": {
+      "enabled": true,
+      "version": "1",
+      "manifest_url": "https://raw.githubusercontent.com/Reyhanzz/search-roleplay-launcher/main/cache_manifest.json",
+      "fallback_manifest_url": "https://github.com/Reyhanzz/search-roleplay-launcher/releases/download/cache-v1/cache_manifest.json",
+      "zip_url": "https://github.com/Reyhanzz/search-roleplay-launcher/releases/download/cache-v1/SearchRP_ModelCache.zip",
+      "zip_sha256": "cdc7fdada9c703b8dcf697562ca9145091d7da7521ea8e2d85b6cbc79fb3da37",
+      "zip_size": 95001561,
+      "file_count": 335
     }
   }
 }
