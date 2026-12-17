@@ -36,13 +36,13 @@
     },
     "model_cache": {
       "enabled": true,
-      "version": "2",
+      "version": "3",
       "manifest_url": "https://raw.githubusercontent.com/Reyhanzz/search-roleplay-launcher/main/cache_manifest.json",
-      "fallback_manifest_url": "https://github.com/Reyhanzz/search-roleplay-launcher/releases/download/cache-v2/cache_manifest.json",
-      "zip_url": "https://github.com/Reyhanzz/search-roleplay-launcher/releases/download/cache-v2/SearchRP_ModelCache.zip",
-      "zip_sha256": "b896bf329913b254e427ddeb61b0a25d7d0d9d1d7211c3da0a01772cb5a672cd",
-      "zip_size": 95994697,
-      "file_count": 338
+      "fallback_manifest_url": "https://github.com/Reyhanzz/search-roleplay-launcher/releases/download/cache-v3/cache_manifest.json",
+      "zip_url": "https://github.com/Reyhanzz/search-roleplay-launcher/releases/download/cache-v3/SearchRP_ModelCache.zip",
+      "zip_sha256": "62ecb38e653fc5880d563e259c45f76b2ed71bff6cff3c7c71290168f746951d",
+      "zip_size": 105640981,
+      "file_count": 400
     }
   }
 }
